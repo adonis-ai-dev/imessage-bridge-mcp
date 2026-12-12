@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>ai.imessage-mcp</string>
+  <key>WorkingDirectory</key>
+  <string>__ROOT__</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__NODE__</string>
+    <string>__ROOT__/dist/index.js</string>
+    <string>--http</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>__PATH__</string>
+    <key>IMSG_PATH</key>
+    <string>__IMSG__</string>
+    <key>IMESSAGE_MCP_HOST</key>
+    <string>__HOST__</string>
+    <key>IMESSAGE_MCP_PORT</key>
+    <string>__PORT__</string>
+    <key>IMESSAGE_MCP_TOKEN</key>
+    <string>__TOKEN__</string>
+  </dict>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>LimitLoadToSessionType</key>
+  <string>Aqua</string>
+  <key>StandardOutPath</key>
+  <string>__HOME__/Library/Logs/imessage-mcp.log</string>
+  <key>StandardErrorPath</key>
+  <string>__HOME__/Library/Logs/imessage-mcp.err</string>
+</dict>
+</plist>
